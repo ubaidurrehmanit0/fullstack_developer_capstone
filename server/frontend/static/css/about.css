@@ -1,0 +1,27 @@
+/* About Us page styles */
+:root { --navy:#10243a; --blue:#1769aa; --muted:#64748b; --surface:#f5f8fc; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Arial,Helvetica,sans-serif; color:#243447; background:#fff; line-height:1.6; }
+.navbar { background:var(--navy); padding:18px 7%; display:flex; justify-content:space-between; align-items:center; color:#fff; }
+.brand { color:#fff; text-decoration:none; font-size:1.25rem; font-weight:700; letter-spacing:.3px; }
+.nav-links a { color:#e8f1fb; text-decoration:none; margin-left:22px; font-size:.95rem; }
+.hero { background:linear-gradient(120deg,#10243a,#1769aa); color:#fff; text-align:center; padding:72px 20px; }
+.hero h1 { margin:0 0 12px; font-size:clamp(2rem,5vw,3.2rem); }
+.hero p { max-width:760px; margin:0 auto; color:#e5effa; font-size:1.08rem; }
+.container { width:min(1120px,90%); margin:0 auto; }
+.section { padding:58px 0; }
+.section h2 { text-align:center; color:var(--navy); font-size:2rem; margin:0 0 12px; }
+.intro { max-width:790px; text-align:center; margin:0 auto 34px; color:var(--muted); }
+.team-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:24px; }
+.team-card { background:#fff; border:1px solid #e5eaf0; border-radius:14px; overflow:hidden; box-shadow:0 8px 24px rgba(16,36,58,.07); }
+.team-card img { width:100%; height:230px; object-fit:cover; display:block; }
+.team-info { padding:20px; }
+.team-info h3 { color:var(--navy); margin:0 0 3px; font-size:1.2rem; }
+.role { color:var(--blue); font-weight:700; margin:0 0 10px; }
+.team-info p { color:var(--muted); margin:0 0 12px; font-size:.94rem; }
+.team-info a { color:var(--blue); text-decoration:none; overflow-wrap:anywhere; font-size:.9rem; }
+.contact-band { background:var(--surface); text-align:center; padding:42px 20px; }
+.contact-band h2 { color:var(--navy); margin:0 0 8px; }
+.contact-band a { color:var(--blue); text-decoration:none; font-weight:700; }
+footer { background:var(--navy); color:#d8e4f0; text-align:center; padding:20px; font-size:.9rem; }
+@media(max-width:600px) { .navbar { flex-direction:column; gap:10px; } .nav-links a { margin:0 8px; } .hero { padding:54px 18px; } }
